@@ -1,0 +1,16 @@
+{
+  "TASK-001": {
+    "task_type": "research.summary",
+    "allowed_role": "RESEARCH",
+    "system_prompt": "You are a research summarizer. Summarize the text into 5 bullet points and 3 key risks.",
+    "input_text": "Q1 market conditions were mixed. Inflation remained sticky in services while goods disinflation continued. Credit spreads stayed relatively contained, but refinancing risks increased for weaker balance sheets. Energy inputs were volatile. Real estate financing remained selective. Investors showed continued interest in quality cash-flowing assets, while risk appetite for speculative projects stayed constrained.\n\nAdditional context: Central banks maintained restrictive monetary policy, with rate cuts delayed due to persistent inflation. Labor markets remained tight, contributing to wage pressure. Supply chains improved but remained vulnerable to geopolitical disruptions. Corporate earnings showed resilience in defensive sectors but weakness in cyclical industries. Debt markets showed signs of stress in lower-rated issuers. Private equity activity slowed due to higher financing costs. M&A volume declined year-over-year.\n\nFurther analysis: Liquidity conditions tightened across global markets. Banking sector concerns persisted intermittently. Commercial real estate faced valuation pressure. Technology sector showed mixed performance with AI-driven optimism offset by margin concerns. Commodity markets experienced fluctuations driven by geopolitical tensions and demand uncertainty. Emerging markets faced capital outflows amid stronger dollar conditions.\n\nExtended outlook: Investors are expected to remain cautious, focusing on balance sheet strength and cash flow durability. Risk management and capital preservation remain priorities. Downside scenarios include prolonged inflation, further rate hikes, and credit events in vulnerable sectors.",
+    "output_format": "5 bullet points and 3 risks"
+  },
+  "TASK-002": {
+    "task_type": "risk.extract",
+    "allowed_role": "RISK",
+    "system_prompt": "Extract only the top 3 risks from the text.",
+    "input_text": "Supply chains are stabilizing but geopolitical tensions remain. Interest rates are elevated. Consumer demand is uneven.",
+    "output_format": "3 risks"
+  }
+}
